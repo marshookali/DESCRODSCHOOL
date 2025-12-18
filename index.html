@@ -1,0 +1,2933 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Branding Masterclass</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Montserrat:wght@400;600;700;800&family=Varela+Round&display=swap"
+    rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --color-bg: #000000;
+      --color-text: #FFFFFF;
+      --color-accent-1: #8ABD4C;
+      /* Lightest Green */
+      --color-accent-2: #708A46;
+      --color-accent-3: #6B8E23;
+      --color-accent-4: #556B2F;
+      /* Darkest Green */
+      --color-container-bg: #5f7d3e;
+      /* Approx soft green for container based on image */
+
+      --font-primary: 'Montserrat', sans-serif;
+      --font-secondary: 'Varela Round', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      font-family: var(--font-primary);
+      overflow-x: hidden;
+      overflow-y: auto;
+      padding-bottom: 120px;
+      min-height: 100vh;
+    }
+
+    @media (max-width: 767px) {
+      body {
+        padding-bottom: 110px;
+      }
+    }
+
+    /* Top Strip */
+    .top-strip {
+      background-color: #8dc73d;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      background-color: #708a46;
+    }
+
+    /* Adjusting layout structure to match image: 
+           There is a top green header area, and then the rounded card starts below or within it.
+           Looking closely: The "Personal Branding Masterclass" text is ON layout, 
+           and the rounded card is BELOW the header text?
+           Actually, looks like:
+           1. Top Strip "Create Engage Grow"
+           2. Header Area (Dark Green) with "Personal Branding Masterclass" & "DEMAND"
+           3. Main Content (Rounded Card) sits inside a black void or is the main body.
+           Wait, user says: "Global ... Background: Solid Black".
+           The image shows a large green container with rounded corners.
+           Let's imply a container wrapper.
+        */
+
+    .nav-container {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0px 10px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-logo-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-logo-right img {
+      height: 120px;
+      width: auto;
+    }
+
+    .nav-logo-text {
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 400;
+      letter-spacing: 0.5px;
+      margin-left: 50px;
+    }
+
+    .nav-logo-text span {
+      display: block;
+      font-weight: 700;
+    }
+
+
+    /* Main Hero Section */
+    .hero-section {
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-card {
+      background-color: #435c19;
+      border-radius: 40px;
+      padding: 40px 20px;
+      width: 100%;
+      max-width: 600px;
+      position: relative;
+      overflow: visible;
+    }
+
+    /* Inner Banner */
+    .inner-banner {
+      background-color: #8bc33c;
+      border-radius: 30px;
+      padding: 12px 30px;
+      text-align: center;
+      display: inline-block;
+      margin-bottom: 20px;
+      width: 100%;
+    }
+
+    .inner-banner h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 0;
+      color: #fff;
+    }
+
+    /* Headline */
+    .headline {
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .headline .highlight-green {
+      color: #8dc73d;
+    }
+
+    /* Mentor Area */
+    .mentor-area {
+      position: relative;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .mentor-img {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      object-fit: contain;
+    }
+
+    .stats-badge {
+      background-color: #fff;
+      color: #435c19;
+      padding: 12px 20px;
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      position: absolute;
+      top: 15%;
+      right: 5%;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      z-index: 10;
+    }
+
+    .stats-badge i {
+      color: #435c19;
+    }
+
+    .mentor-name-tag {
+      background-color: #8bc33c;
+      padding: 15px 25px;
+      border-radius: 15px;
+      display: inline-block;
+      transform: translateY(-20px);
+      text-align: left;
+      width: 90%;
+      max-width: 300px;
+    }
+
+    .mentor-name {
+      font-weight: 800;
+      font-size: 1.2rem;
+      display: block;
+      text-transform: uppercase;
+    }
+
+    .mentor-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      opacity: 0.9;
+    }
+
+    /* CTA Buttons */
+    .cta-container {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .btn-cta {
+      font-family: var(--font-primary);
+      background-color: #fff;
+      color: #435c19;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 20px;
+      font-size: 1rem;
+      font-weight: 700;
+      width: 100%;
+      max-width: 300px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      text-align: center;
+      line-height: 1.4;
+    }
+
+    .btn-cta .cta-label {
+      font-weight: 400;
+      font-size: 0.9rem;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .btn-cta .cta-value {
+      font-weight: 700;
+      font-size: 1.1rem;
+      display: block;
+    }
+
+    .btn-cta:hover {
+      transform: scale(1.02);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Four-Pointed Star Decoration */
+    .star {
+      position: absolute;
+      color: #fff;
+      font-size: 24px;
+      line-height: 1;
+      z-index: 5;
+    }
+
+    .star-1 {
+      top: 8%;
+      left: 8%;
+      font-size: 24px;
+    }
+
+    .star-2 {
+      top: 8%;
+      right: 8%;
+      font-size: 18px;
+    }
+
+    .star-3 {
+      top: 20%;
+      left: 5%;
+      font-size: 18px;
+    }
+
+    .star-4 {
+      top: 25%;
+      right: 5%;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    /* Four-pointed star using CSS */
+    .star::before {
+      content: '✦';
+      display: block;
+    }
+
+    /* Mobile Responsive Styles */
+    @media (max-width: 767px) {
+      .nav-logo-right img {
+        height: 30px;
+      }
+
+      .nav-logo-text {
+        font-size: 0.9rem;
+      }
+
+      .hero-card {
+        padding: 30px 15px;
+        border-radius: 30px;
+      }
+
+      .inner-banner {
+        padding: 10px 20px;
+        width: 100%;
+      }
+
+      .inner-banner h2 {
+        font-size: 1rem;
+      }
+
+      .headline {
+        font-size: 1.5rem;
+        margin-bottom: 25px;
+      }
+
+      .mentor-img {
+        max-width: 250px;
+      }
+
+      .stats-badge {
+        position: relative;
+        top: auto;
+        right: auto;
+        margin-bottom: 15px;
+        font-size: 0.9rem;
+        padding: 10px 15px;
+      }
+
+      .mentor-name-tag {
+        width: 100%;
+        max-width: 100%;
+        padding: 12px 20px;
+      }
+
+      .btn-cta {
+        max-width: 100%;
+        padding: 12px 20px;
+        font-size: 0.9rem;
+      }
+
+      .star {
+        font-size: 16px;
+      }
+
+      .star-1 {
+        font-size: 18px;
+      }
+
+      .star-2 {
+        font-size: 14px;
+      }
+
+      .star-3 {
+        font-size: 14px;
+      }
+
+      .star-4 {
+        font-size: 12px;
+      }
+
+      /* Pain Points Mobile Styles */
+      .pp-card {
+        padding: 15px;
+        min-height: 95px;
+      }
+
+      .pp-card h3 {
+        font-size: 1.4rem;
+      }
+
+      .pp-card img {
+        width: 100px;
+      }
+
+      /* Cards 1 & 3: Image on right */
+      .card-large-left,
+      .card-mid-right {
+        align-items: flex-end;
+      }
+
+      .card-large-left img,
+      .card-mid-right img {
+        margin-left: 5px;
+        margin-right: -5px;
+        align-self: flex-end;
+      }
+
+      .card-large-left h3,
+      .card-mid-right h3 {
+        text-align: left;
+      }
+
+      /* Cards 2 & 4: Image on left */
+      .card-top-right,
+      .card-bottom-full {
+        align-items: flex-end;
+      }
+
+      .card-top-right img,
+      .card-bottom-full img {
+        margin-left: 0;
+        margin-right: 5px;
+        align-self: flex-end;
+        position: relative;
+        bottom: 0;
+        left: 0;
+      }
+
+      .card-top-right,
+      .card-bottom-full {
+        padding-left: 0;
+        padding-bottom: 0;
+      }
+
+      .card-top-right h3,
+      .card-bottom-full h3 {
+        text-align: right;
+      }
+    }
+
+    /* Helpers */
+    .desktop-only {
+      display: none;
+    }
+
+    /* 
+           RESPONSIVE: Desktop (Landscape/Large Screens)
+           Transform to 2-Column Layout
+        */
+    @media (min-width: 1024px) {
+      .hero-card {
+        max-width: 1200px;
+        padding: 60px;
+        display: flex;
+        flex-direction: row;
+        /* 2 Columns */
+        align-items: center;
+        justify-content: space-between;
+        gap: 50px;
+      }
+
+      /* Left Column: Headline, Badge, CTAs */
+      .left-col {
+        flex: 1;
+        text-align: left;
+        order: 1;
+      }
+
+      .inner-banner {
+        margin: 0 0 30px 0;
+        text-align: left;
+        background-color: #8bc33c;
+        display: inline-block;
+        width: auto;
+        padding: 12px 30px;
+      }
+
+      .inner-banner h2 {
+        font-size: 1.4rem;
+      }
+
+      .headline {
+        text-align: left;
+        font-size: 3rem;
+        margin-bottom: 50px;
+      }
+
+      .cta-container {
+        align-items: flex-start;
+        /* Left align */
+      }
+
+      /* Right Column: Mentor */
+      .right-col {
+        flex: 1;
+        position: relative;
+        order: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .mentor-area {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+      }
+
+      .mentor-img {
+        max-width: 450px;
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+        object-fit: contain;
+      }
+
+      .stats-badge {
+        top: 10%;
+        right: 5%;
+        font-size: 1.1rem;
+        padding: 15px 25px;
+      }
+
+      .mentor-name-tag {
+        margin-top: -40px;
+        position: relative;
+        z-index: 5;
+        font-size: 1.1rem;
+        background-color: #8bc33c;
+      }
+    }
+
+    /* --- Scroll Banner Section --- */
+    .scroll-banner-section {
+      position: relative;
+      width: 100%;
+
+      height: 180px;
+      /* Reduced from 300px */
+      background-color: #000;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: -50px;
+      /* Overlap slightly with hero or just sit below */
+      z-index: 1;
+      /* Below hero if hero has z-index? */
+    }
+
+    .banner-band {
+      position: absolute;
+      width: 200%;
+      /* Make it much wider than screen */
+      /* padding: 15px 0; */
+      padding: 5px 0;
+      background-color: #8dc73d;
+      /* #8ABD4C with alpha */
+      color: #fff;
+      font-family: var(--font-primary);
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      white-space: nowrap;
+      display: flex;
+      /* To hold repeated text spans if needed */
+      align-items: center;
+      box-shadow: 0 0 20px rgba(138, 189, 76, 0.4);
+    }
+
+    .band-1 {
+      top: 50%;
+      left: 50%;
+      /* Start centered, then rotate/translate for animation */
+      /* Note: We need to combine static centering with dynamic scrolling. 
+         Ideally, wrapper centers it, inner scrolls.
+      */
+      transform: translate(-50%, -50%) rotate(2deg);
+      width: 120vw;
+      /* Ensure it covers corners */
+      justify-content: center;
+      /* Center content initially */
+    }
+
+    .band-1 .banner-content {
+      animation: scroll-left-to-right 30s linear infinite;
+    }
+
+    .band-2 {
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(-2deg);
+      width: 120vw;
+      justify-content: center;
+    }
+
+    .band-2 .banner-content {
+      animation: scroll-right-to-left 30s linear infinite;
+    }
+
+    /* We need to move animation to the content inside, 
+       because the band itself must stay fixed in position to remain crossed at center.
+    */
+
+    @keyframes scroll-left-to-right {
+      0% {
+        transform: translateX(-25%);
+      }
+
+      100% {
+        transform: translateX(25%);
+      }
+
+      /* Move half of the duplicated width */
+    }
+
+    @keyframes scroll-right-to-left {
+      0% {
+        transform: translateX(25%);
+      }
+
+      100% {
+        transform: translateX(-25%);
+      }
+    }
+
+    /* --- Video Section --- */
+    .video-section {
+      padding: 30px 20px;
+      display: flex;
+      justify-content: center;
+      background-color: var(--color-bg);
+    }
+
+    .video-container {
+      width: 100%;
+      max-width: 900px;
+
+      background-color: #fff;
+      /* White card as per screenshot hint */
+      border-radius: 40px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      position: relative;
+      padding-top: 45%;
+      /* Reduced from 56.25% to decrease height */
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* --- Pain Points Section --- */
+    .pain-points-section {
+      padding: 40px 10px;
+      background-color: #000;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+
+    }
+
+    .pain-points-container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .pp-headline {
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 50px;
+      line-height: 1.2;
+    }
+
+    .pp-headline span {
+      color: #8dc73d;
+    }
+
+    /* Grid Layout */
+    .pp-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    /* Cards */
+    .pp-card {
+      border-radius: 30px;
+      /* padding: 20px; */
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      background-color: #8dc73d;
+      color: #fff;
+      min-height: 120px;
+    }
+
+    .pp-card h3 {
+      font-size: 1.8rem;
+      font-weight: 800;
+      line-height: 1.1;
+      z-index: 2;
+      margin: 0;
+      flex: 1;
+    }
+
+    .pp-card img {
+      width: 150px;
+      height: auto;
+      flex-shrink: 0;
+      /* position: absolute;  Only for specific cards */
+    }
+
+    /* Cards 1 & 3: Image on right, aligned to bottom */
+    .card-large-left,
+    .card-mid-right {
+      align-items: flex-end;
+    }
+
+    .card-large-left img,
+    .card-mid-right img {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      margin: 0;
+    }
+
+    .card-large-left h3,
+    .card-mid-right h3 {
+      text-align: left;
+    }
+
+    /* Cards 2 & 4: Image on left, aligned to bottom */
+    .card-top-right,
+    .card-bottom-full {
+      align-items: flex-end;
+      padding-left: 0;
+      padding-bottom: 0;
+    }
+
+    .card-top-right img,
+    .card-bottom-full img {
+      margin-left: 0;
+      margin-right: 5px;
+      align-self: flex-end;
+      position: relative;
+      bottom: 0;
+      left: 0;
+    }
+
+    .card-top-right h3,
+    .card-bottom-full h3 {
+      text-align: right;
+    }
+
+    /* Cards 2 & 4: Darker green background */
+    .card-top-right,
+    .card-bottom-full {
+      background-color: #556b2f;
+    }
+
+
+    /* Desktop Layout */
+    @media (min-width: 1024px) {
+      .pp-grid {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 30px;
+        row-gap: 20px;
+      }
+
+      .pp-card {
+        min-height: 130px;
+        padding: 25px 15px 25px 25px;
+      }
+
+      .card-top-right,
+      .card-bottom-full {
+        padding: 25px 25px 0 0;
+      }
+
+      .pp-card img {
+        width: 180px;
+      }
+
+      .card-large-left img,
+      .card-mid-right img,
+      .card-top-right img,
+      .card-bottom-full img {
+        width: 180px;
+      }
+
+      .pp-headline {
+        font-size: 3.5rem;
+      }
+    }
+
+    /* --- Achievements Section --- */
+    .achievements-section {
+      padding: 80px 20px;
+      background-color: #000;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .achievements-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .ach-headline {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 60px;
+      line-height: 1.1;
+    }
+
+    .ach-headline span {
+      color: #8dc73d;
+    }
+
+    .ach-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .ach-card {
+      background-color: #8dc73d;
+      color: #fff;
+      padding: 50px 30px;
+      border-radius: 40px;
+      font-size: 1.8rem;
+      font-weight: 800;
+      line-height: 1.1;
+      text-align: center;
+      flex: 1;
+      /* Ensure visual consistency */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 200px;
+    }
+
+    @media (min-width: 1024px) {
+      .ach-grid {
+        flex-direction: row;
+      }
+
+      .ach-card {
+        font-size: 2rem;
+        padding: 60px 40px;
+        min-height: 250px;
+      }
+    }
+
+    /* --- Course Module Section --- */
+    .course-module-section {
+      padding: 80px 20px;
+      background-color: #000;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .module-container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .module-headline {
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 50px;
+    }
+
+    .module-headline span {
+      color: #8dc73d;
+    }
+
+    .module-grid {
+      display: grid;
+      gap: 15px;
+      grid-template-columns: 1fr;
+    }
+
+    .module-item {
+      background-color: #8dc73d;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+
+    .module-header {
+      padding: 25px 30px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: #fff;
+      line-height: 1.2;
+    }
+
+    .module-header .icon {
+      font-size: 1.5rem;
+      font-weight: 400;
+      transition: transform 0.3s ease;
+    }
+
+    .module-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out, padding 0.3s ease;
+      background-color: #3a3939;
+      padding: 0 30px;
+    }
+
+    .module-content.active {
+      padding-bottom: 30px;
+    }
+
+    .module-content p {
+      font-size: 1rem;
+      line-height: 1.5;
+      font-weight: 500;
+      margin: 0;
+    }
+
+    @media (min-width: 1024px) {
+      .module-grid {
+        grid-template-columns: 1fr 1fr;
+        /* 2 Columns */
+        column-gap: 30px;
+        row-gap: 20px;
+      }
+
+      .module-headline {
+        font-size: 3rem;
+      }
+    }
+
+    /* --- Course Mentor Section --- */
+    .course-mentor-section {
+      padding: 80px 20px;
+      background-color: #000;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      position: relative;
+    }
+
+    .course-mentor-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .course-mentor-logo {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-left: 0;
+    }
+
+    .course-mentor-logo h2 {
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .course-mentor-logo .course-text {
+      color: #fff;
+    }
+
+    .course-mentor-logo .mentor-text {
+      color: #8dc73d;
+    }
+
+    .course-mentor-content {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      min-height: 500px;
+    }
+
+    .mentor-portrait-wrapper {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      z-index: 2;
+      width: 35%;
+      max-width: 400px;
+    }
+
+    .mentor-portrait {
+      width: 100%;
+      height: auto;
+      filter: grayscale(100%);
+      display: block;
+      object-fit: contain;
+      object-position: bottom;
+    }
+
+    .mentor-info-card {
+      background-color: #f5f5f5;
+      border-radius: 40px;
+      padding: 60px 50px;
+      margin-left: 25%;
+      width: 75%;
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 400px;
+    }
+
+    .mentor-badge {
+      background-color: #8dc73d;
+      border-radius: 20px;
+      padding: 20px 25px;
+      display: inline-block;
+      position: absolute;
+      left: 35%;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      min-width: 250px;
+    }
+
+    .mentor-badge-name {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #fff;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      display: block;
+      line-height: 1.2;
+    }
+
+    .mentor-badge-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #fff;
+      line-height: 1.5;
+    }
+
+    .follower-count {
+      text-align: right;
+      flex: 1;
+      padding-right: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .follower-count-number {
+      font-size: 4.8rem;
+      font-weight: 900;
+      color: #556B2F;
+      line-height: 1;
+    }
+
+    .follower-count-label {
+      font-size: 4.8rem;
+      font-weight: 900;
+      color: #556B2F;
+      line-height: 1.05;
+    }
+
+    .follower-count-platform {
+      font-size: 4.8rem;
+      font-weight: 900;
+      color: #556B2F;
+      line-height: 1.05;
+    }
+
+    /* Tablet Layout */
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .course-mentor-content {
+        min-height: 450px;
+      }
+
+      .mentor-portrait-wrapper {
+        width: 40%;
+      }
+
+      .mentor-info-card {
+        margin-left: 30%;
+        width: 70%;
+        padding: 50px 40px;
+        min-height: 350px;
+      }
+
+      .mentor-badge {
+        left: 40%;
+        min-width: 220px;
+      }
+
+      .follower-count-number {
+        font-size: 3.5rem;
+      }
+
+      .follower-count-label {
+        font-size: 1.4rem;
+      }
+    }
+
+    /* Desktop Layout */
+    @media (min-width: 1024px) {
+      .course-mentor-logo h2 {
+        font-size: 4rem;
+      }
+
+      .course-mentor-content {
+        min-height: 550px;
+      }
+
+      .mentor-portrait-wrapper {
+        width: 35%;
+        max-width: 450px;
+      }
+
+      .mentor-info-card {
+        padding: 70px 60px;
+        min-height: 450px;
+      }
+
+      .mentor-badge {
+        padding: 25px 30px;
+        min-width: 280px;
+      }
+
+      .mentor-badge-name {
+        font-size: 2rem;
+      }
+
+      .mentor-badge-title {
+        font-size: 1rem;
+      }
+
+      .follower-count-number {
+        font-size: 5.5rem;
+      }
+
+      .follower-count-label {
+        font-size: 1.8rem;
+      }
+
+      .follower-count-platform {
+        font-size: 1.1rem;
+      }
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 767px) {
+      .course-mentor-section {
+        padding: 60px 15px;
+      }
+
+      .course-mentor-logo {
+        text-align: center;
+        margin-bottom: 30px;
+        padding-left: 0;
+      }
+
+      .course-mentor-logo h2 {
+        font-size: 2rem;
+      }
+
+      .course-mentor-content {
+        flex-direction: column;
+        min-height: auto;
+        align-items: center;
+      }
+
+      .mentor-portrait-wrapper {
+        position: relative;
+        width: 100%;
+        max-width: 300px;
+        margin-bottom: 20px;
+      }
+
+      .mentor-portrait {
+        filter: grayscale(100%);
+      }
+
+      .mentor-info-card {
+        margin-left: 0;
+        width: 100%;
+        padding: 40px 25px;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        min-height: auto;
+      }
+
+      .mentor-badge {
+        position: relative;
+        left: auto;
+        top: auto;
+        transform: none;
+        width: 100%;
+        max-width: 280px;
+        padding: 18px 22px;
+        text-align: center;
+      }
+
+      .mentor-badge-name {
+        font-size: 1.5rem;
+      }
+
+      .mentor-badge-title {
+        font-size: 0.9rem;
+      }
+
+      .follower-count {
+        text-align: center;
+        width: 100%;
+        padding-right: 0;
+      }
+
+      .follower-count-number {
+        font-size: 3.5rem;
+      }
+
+      .follower-count-label {
+        font-size: 1.3rem;
+      }
+
+      .follower-count-platform {
+        font-size: 0.95rem;
+      }
+    }
+
+    /* --- Creators We Work With Section --- */
+    .creators-section {
+      padding: 80px 20px;
+      background-color: #000;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      overflow: hidden;
+    }
+
+    .creators-container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .creators-headline {
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 60px;
+      line-height: 1.2;
+    }
+
+    .creators-headline .creators-text {
+      color: #8dc73d;
+    }
+
+    .creators-headline .work-text {
+      color: #fff;
+    }
+
+    /* Marquee Container */
+    .creators-marquee-wrapper {
+      overflow: hidden;
+      position: relative;
+      width: 100%;
+      padding: 20px 0;
+      mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
+    }
+
+    .creators-marquee-track {
+      display: flex;
+      gap: 30px;
+      width: fit-content;
+      animation: scroll-creators 50s linear infinite;
+      will-change: transform;
+    }
+
+    .creators-marquee-wrapper:hover .creators-marquee-track {
+      animation-play-state: paused;
+    }
+
+    /* Card Styles */
+    .creator-card {
+      flex: 0 0 auto;
+      width: 280px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .creator-image-wrapper {
+      position: relative;
+      width: 100%;
+      margin-bottom: 0;
+      /* padding: 0 10px; */
+    }
+
+    .creator-bg {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 90%;
+      height: 110%;
+      /* background-color: #8dc73d; */
+      border-radius: 0 50% 50% 0;
+      z-index: 0;
+      clip-path: polygon(0 0, 90% 0, 90% 100%, 0 100%);
+    }
+
+    .creator-image {
+      position: relative;
+      width: 100%;
+      padding-top: 130%;
+      overflow: hidden;
+      border-radius: 15px;
+      z-index: 1;
+
+
+    }
+
+    .creator-image img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      /* filter: grayscale(100%); */
+      /* background-color: #8dc73d; */
+    }
+
+    .creator-name {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #8dc73d;
+      margin-top: 5px;
+      margin-bottom: 5px;
+      text-transform: uppercase;
+      line-height: 1.2;
+      letter-spacing: 0.5px;
+    }
+
+    .creator-role {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      line-height: 1.4;
+    }
+
+    /* Animation */
+    @keyframes scroll-creators {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 767px) {
+      .creators-section {
+        padding: 60px 15px;
+      }
+
+      .creators-headline {
+        font-size: 1.8rem;
+        margin-bottom: 40px;
+      }
+
+      .creator-card {
+        width: calc(100vw - 60px);
+        min-width: 250px;
+      }
+
+      .creators-marquee-track {
+        gap: 20px;
+        animation-duration: 60s;
+      }
+
+      .creators-marquee-wrapper {
+        mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+        -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+      }
+    }
+
+    /* Desktop - Show 3-4 cards */
+    @media (min-width: 1024px) {
+      .creators-headline {
+        font-size: 3.5rem;
+      }
+
+      .creator-card {
+        width: 320px;
+      }
+
+      .creator-name {
+        font-size: 1.5rem;
+      }
+
+      .creator-role {
+        font-size: 1.1rem;
+      }
+    }
+
+    /* --- Pricing Plans Section --- */
+    .pricing-section {
+      padding: 80px 20px;
+      background-color: #000;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .pricing-container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .pricing-headline {
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 60px;
+      line-height: 1.2;
+    }
+
+    .pricing-headline span {
+      color: #8dc73d;
+    }
+
+    /* Pricing Cards Grid */
+    .pricing-grid {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      align-items: stretch;
+    }
+
+    .pricing-card {
+      background-color: #58751c;
+      border-radius: 30px 50px 30px 30px;
+      padding: 40px 30px;
+      flex: 1;
+      max-width: 380px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: 2px solid transparent;
+    }
+
+    .pricing-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(141, 199, 61, 0.5);
+      border-color: #8dc73d;
+    }
+
+    .plan-title {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .plan-price {
+      font-size: 3rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 30px;
+      text-align: center;
+      line-height: 1;
+    }
+
+    .plan-features {
+      flex: 1;
+      margin-bottom: 30px;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      font-size: 1rem;
+      color: #fff;
+      line-height: 1.5;
+    }
+
+    .feature-item i {
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .feature-item .fa-square-check {
+      color: #8dc73d;
+    }
+
+    .feature-item .fa-square-xmark {
+      color: #ff4444;
+    }
+
+    .plan-button {
+      background-color: #fff;
+      color: #8dc73d;
+      border: none;
+      padding: 18px 30px;
+      border-radius: 15px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: default;
+      transition: all 0.3s ease;
+      text-align: center;
+      width: 100%;
+      margin-top: auto;
+    }
+
+    .plan-button:hover {
+      cursor: pointer;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
+    }
+
+    /* Mobile - Horizontal Scroll Carousel */
+    @media (max-width: 1023px) {
+      .pricing-section {
+        padding: 60px 15px;
+      }
+
+      .pricing-headline {
+        font-size: 1.8rem;
+        margin-bottom: 40px;
+      }
+
+      .pricing-grid {
+        display: flex;
+        flex-direction: row;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        padding-bottom: 10px;
+        gap: 20px;
+      }
+
+      .pricing-grid::-webkit-scrollbar {
+        display: none;
+      }
+
+      .pricing-card {
+        flex: 0 0 calc(100% - 40px);
+        min-width: calc(100% - 40px);
+        max-width: calc(100% - 40px);
+        scroll-snap-align: center;
+        scroll-snap-stop: always;
+      }
+
+      .pricing-card:hover {
+        transform: scale(1.02);
+      }
+    }
+
+    /* Desktop - Static Grid */
+    @media (min-width: 1024px) {
+      .pricing-headline {
+        font-size: 3.5rem;
+      }
+
+      .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        overflow: visible;
+      }
+
+      .pricing-card {
+        max-width: 100%;
+      }
+    }
+
+    /* --- Footer Section --- */
+    .footer-section {
+      background-color: #6a9413;
+      color: #fff;
+      font-family: var(--font-primary);
+      margin-top: 100px;
+      padding: 10px 5px;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+      text-align: center;
+    }
+
+    .footer-column {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+
+    /* Mobile Order: Follow Us (1) → Contact Us (2) → Logo (3) */
+    .footer-column-left {
+      order: 1;
+    }
+
+    .footer-column-right {
+      order: 2;
+    }
+
+    .footer-column-center {
+      order: 3;
+    }
+
+    .footer-column-title {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .footer-social-icons {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .footer-social-icons a {
+      color: #fff;
+      font-size: 2rem;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+      cursor: pointer;
+    }
+
+    .footer-social-icons a:hover {
+      transform: scale(1.1);
+      opacity: 0.8;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .footer-logo img {
+      max-width: 200px;
+      height: auto;
+    }
+
+
+    /* Desktop Layout */
+    @media (min-width: 768px) {
+      .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+      }
+
+      .footer-column {
+        flex: 1;
+        align-items: flex-start;
+      }
+
+      /* Reset order for desktop: Follow Us (1) | Logo (2) | Contact Us (3) */
+      .footer-column-left {
+        order: 1;
+      }
+
+      .footer-column-center {
+        order: 2;
+        align-items: center;
+        flex: 1;
+      }
+
+      .footer-column-right {
+        order: 3;
+        align-items: flex-end;
+        flex: 1;
+      }
+
+      .footer-social-icons {
+        justify-content: flex-start;
+      }
+
+      .footer-column-right .footer-social-icons {
+        justify-content: flex-end;
+      }
+
+      .footer-column-right {
+        text-align: right;
+      }
+    }
+
+    /* --- Fixed Enroll Button --- */
+    .fixed-enroll-button {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 9999;
+      padding: 15px 20px;
+      background-color: rgba(0, 0, 0, 0.8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .fixed-enroll-button button {
+      background-color: #fff;
+      color: #6A9413;
+      border: none;
+      padding: 18px 50px;
+      border-radius: 50px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      font-family: var(--font-primary);
+      cursor: pointer;
+      /* transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 0.5px; */
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .fixed-enroll-button button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      cursor: pointer;
+    }
+
+    .fixed-enroll-button button:active {
+      transform: translateY(0);
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 767px) {
+      .fixed-enroll-button {
+        padding: 15px;
+      }
+
+      .fixed-enroll-button button {
+        font-size: 1rem;
+        padding: 15px 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top Strip -->
+  <div class="top-strip">
+    Create Engage Grow
+  </div>
+
+  <!-- Header / Nav Area -->
+  <!-- Note: In implementation, background color handling needs care. 
+         The top part of the page in screenshot is Green. 
+         But Global requires "Background: Solid Black".
+         The image shows the green container is effectively the hero.
+         We will keep the body black, and the nav area can be within the flow or distinct.
+         Let's put the Nav inside the main container visual flow or separate.
+         Based on "Top Banner Strip" then "Navigation Area", then "Main Headline" inside "Large Container"..
+         Actually, strictly looking at the image:
+         The top strip is 100% width.
+         The "Navigation" (Text left, Button right) sits on a dark green background.
+         The "Rounded Hero Card" sits below that? OR is the navigation part of the rounded card?
+         In the image, the "Personal Branding Masterclass" is white text on a green background.
+         The Rounded Card STARTS below the nav? Or contains it?
+         Looking at corner radius: The TOP of the image is square (the strip).
+         The "Personal Branding..." area has square corners at top?
+         Then the "Personal Branding Mastery" inner banner is inside a rounded container.
+         
+         Correction: The "Personal Branding Masterclass" line is likely just above the rounded container background, 
+         or the rounded container starts AFTER the top navigation.
+         Let's assume:
+         1. Top Strip (Full width)
+         2. Nav Bar (Full width, Green Background to match hero or transparent?) 
+            Let's make Nav Bar Green key color to blend.
+         3. Hero Card (Rounded green container) centered in black body? 
+    -->
+
+  <div class="nav-wrapper">
+    <nav class="nav-container">
+      <div class="nav-logo">
+        <div class="nav-logo-text">
+          Personal <br>
+          <span>Branding Masterclass</span>
+        </div>
+      </div>
+      <div class="nav-logo-right">
+        <img src="d logo.png" alt="Logo">
+      </div>
+    </nav>
+  </div>
+
+  <!-- Main Hero Section -->
+  <section class="hero-section">
+    <div class="hero-card">
+
+      <!-- Four-Pointed Stars -->
+      <div class="star star-1"></div>
+      <div class="star star-2"></div>
+      <div class="star star-3"></div>
+      <div class="star star-4"></div>
+
+      <div class="left-col">
+        <div class="inner-banner">
+          <h2>Personal Branding Mastery</h2>
+        </div>
+
+        <h1 class="headline">
+          Build a Personal Brand <br>
+          That Gets You <span class="highlight-green">Clients,</span> <br>
+          <span class="highlight-green">Respect</span> & <span class="highlight-green">Opportunities</span>
+        </h1>
+
+        <div class="cta-container">
+          <button class="btn-cta">
+            <span class="cta-label">Course Duration</span>
+            <span class="cta-value">1hr 30 min +</span>
+          </button>
+          <button class="btn-cta">
+            <span class="cta-value">Monthly Mentorship Session</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="right-col">
+        <div class="stats-badge">
+          <i class="fa-solid fa-graduation-cap"></i> <span>565+ Enrolled</span>
+        </div>
+
+        <div class="mentor-area">
+          <img src="nisam vm.png" alt="Nisam VM" class="mentor-img">
+          <div class="mentor-name-tag">
+            <span class="mentor-name">NISAM VM</span>
+            <span class="mentor-title">CEO - Desgro Media <br> Demand School</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Scroll Banner Section -->
+  <section class="scroll-banner-section">
+    <div class="banner-band band-1">
+      <!-- Text repeated enough to cover flow. 
+                 Using Javascript to populate might be cleaner, 
+                 but user asked for CSS focus. We can put a few here and duplicated.
+                 For infinite scroll, we need the pattern to repeat. 
+            -->
+      <div class="banner-content">
+        Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create
+        Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow .
+        Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create
+        Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow .
+      </div>
+    </div>
+    <div class="banner-band band-2">
+      <div class="banner-content">
+        Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create
+        Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow .
+        Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create
+        Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow .
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section class="video-section">
+    <div class="video-container">
+      <iframe src="https://drive.google.com/file/d/137Jn0KtvUH8ZoMWV-JzwZwt4ilAccBxS/view?usp=sharing" width="640"
+        height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Pain Points Section -->
+  <section class="pain-points-section">
+    <div class="pain-points-container">
+      <h2 class="pp-headline">
+        <span>Struggling</span> With <br>
+        Any of These?
+      </h2>
+
+      <div class="pp-grid">
+        <!-- Item 1: Large Left -->
+        <div class="pp-card card-large-left">
+          <h3>Not Knowing <br> Where <br> to Start</h3>
+          <img src="asna2.png" alt="Thinking Person">
+        </div>
+
+        <!-- Item 2: Top Right -->
+        <div class="pp-card card-top-right">
+          <img src="aflu2.png" alt="Low Engagement">
+          <h3>Low Engagement & <br> No Community</h3>
+        </div>
+
+        <!-- Item 3: Mid Right -->
+        <div class="pp-card card-mid-right">
+          <h3>Poor Content <br> Structure</h3>
+          <img src="asna1.png" alt="Poor Content Structure">
+        </div>
+
+        <!-- Item 4: Bottom Full -->
+        <div class="pp-card card-bottom-full">
+          <img src="aflu-1.png" alt="Lack of Consistency">
+          <h3>Lack of Consistency</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section class="achievements-section">
+    <div class="achievements-container">
+      <h2 class="ach-headline">
+        Here's What <br>
+        You'll <span>Achieve</span>
+      </h2>
+
+      <div class="ach-grid">
+        <!-- Card 1 -->
+        <div class="ach-card">
+          Build Your <br> Identity
+        </div>
+
+        <!-- Card 2 -->
+        <div class="ach-card">
+          Grow Your <br> Engagement
+        </div>
+
+        <!-- Card 3 -->
+        <div class="ach-card">
+          Become a <br> Recognised <br> Expert
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </div>
+  </section>
+
+  <!-- Course Module Section -->
+  <section class="course-module-section">
+    <div class="module-container">
+      <h2 class="module-headline">Course <span>Module</span></h2>
+
+      <div class="module-grid">
+        <!-- Module 1 -->
+        <div class="module-item">
+          <div class="module-header">
+            <span>Module 1: <br> Why Personal Branding</span>
+            <i class="fa-solid fa-plus icon"></i>
+          </div>
+          <div class="module-content">
+            <p>• Why personal branding matters in today's digital-first world<br>
+              • How a strong personal brand creates career and business opportunities<br>
+              • The impact of personal branding on trust, influence, and visibility</p>
+          </div>
+        </div>
+
+        <!-- Module 2 -->
+        <div class="module-item">
+          <div class="module-header">
+            <span>Module 2: <br> Building Your Brand Foundation</span>
+            <i class="fa-solid fa-plus icon"></i>
+          </div>
+          <div class="module-content">
+            <p>• Identifying your niche and area of expertise<br>
+              • How to understand your target audience and their needs<br>
+              • Defining your brand personality and tone of voice</p>
+          </div>
+        </div>
+
+        <!-- Module 3 -->
+        <div class="module-item">
+          <div class="module-header">
+            <span>Module 3: <br> Content Creation</span>
+            <i class="fa-solid fa-plus icon"></i>
+          </div>
+          <div class="module-content">
+            <p>• Types of content that work for personal brands<br>
+              • Creating content that reflects your identity and expertise<br>
+              • Basics of storytelling for personal branding<br>
+              • Building confidence to show up on camera or in writing</p>
+          </div>
+        </div>
+
+        <!-- Module 4 -->
+        <div class="module-item">
+          <div class="module-header">
+            <span>Module 4: <br> Viral Content Creation</span>
+            <i class="fa-solid fa-plus icon"></i>
+          </div>
+          <div class="module-content">
+            <p>• Psychology behind viral content<br>
+              • What makes people stop scrolling<br>
+              • Using emotions, relatability, and trends effectively</p>
+          </div>
+        </div>
+
+        <!-- Module 5 -->
+        <div class="module-item">
+          <div class="module-header">
+            <span>Module 5: <br> Content Structure</span>
+            <i class="fa-solid fa-plus icon"></i>
+          </div>
+          <div class="module-content">
+            <p>• Simple frameworks to organise content ideas<br>
+              • How to script short-form and long-form content<br>
+              • Structuring posts for clarity and impact</p>
+          </div>
+        </div>
+
+        <!-- Module 6 -->
+        <div class="module-item">
+          <div class="module-header">
+            <span>Module 6: <br> Community Building and Engagement</span>
+            <i class="fa-solid fa-plus icon"></i>
+          </div>
+          <div class="module-content">
+            <p>• Difference between followers and community<br>
+              • Building trust through authentic interaction<br>
+              • How to engage using comments, DMs, and stories</p>
+          </div>
+        </div>
+
+        <!-- Module 7 -->
+        <div class="module-item">
+          <div class="module-header">
+            <span>Module 7: <br> Establishing Industry Authority</span>
+            <i class="fa-solid fa-plus icon"></i>
+          </div>
+          <div class="module-content">
+            <p>• Positioning yourself as an industry expert<br>
+              • Creating thought leadership content<br>
+              • Sharing insights, opinions, and experiences confidently</p>
+          </div>
+        </div>
+
+        <!-- Module 8 -->
+        <div class="module-item">
+          <div class="module-header">
+            <span>Module 8: <br> The Motivation and The Consistency</span>
+            <i class="fa-solid fa-plus icon"></i>
+          </div>
+          <div class="module-content">
+            <p>• Developing the right mindset for long-term growth<br>
+              • Overcoming fear, self-doubt, and burnout<br>
+              • Building habits that keep your personal brand growing</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!--  mentor -->
+
+
+
+
+
+  <!-- Course Mentor Section -->
+  <section class="course-mentor-section">
+    <div class="course-mentor-container">
+      <div class="course-mentor-logo">
+        <h2>
+          <span class="course-text">Course</span> <span class="mentor-text">Mentor</span>
+        </h2>
+      </div>
+
+      <div class="course-mentor-content">
+        <div class="mentor-portrait-wrapper">
+          <img src="nisam.png" alt="Nisam VM" class="mentor-portrait">
+        </div>
+
+        <div class="mentor-info-card">
+          <div class="mentor-badge">
+            <span class="mentor-badge-name">NISAM VM</span>
+            <span class="mentor-badge-title">
+              CEO - Desgro Media<br>
+              Demand School
+            </span>
+          </div>
+
+          <div class="follower-count">
+            <div class="follower-count-number">146k+</div>
+            <div class="follower-count-label">Followers</div>
+            <div class="follower-count-platform">on Instagram</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Creators We Work With Section -->
+  <section class="creators-section">
+    <div class="creators-container">
+      <h2 class="creators-headline">
+        <span class="creators-text">Creators</span> <span class="work-text">we Work with</span>
+      </h2>
+
+      <div class="creators-marquee-wrapper">
+        <div class="creators-marquee-track">
+          <!-- First Set of Cards -->
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="jesna.png" alt="Jesna">
+              </div>
+            </div>
+            <div class="creator-name">JESNA M</div>
+            <div class="creator-role">Content Strategist</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="shamsudheen.png" alt="Shamsudheen">
+              </div>
+            </div>
+            <div class="creator-name">SHAMSUDHEEN</div>
+            <div class="creator-role">Digital Marketing Expert</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="sreelal.png" alt="Sreelal">
+              </div>
+            </div>
+            <div class="creator-name">SREELAL</div>
+            <div class="creator-role">Brand Consultant</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="abida rasheed.png" alt="Abida Rasheed">
+              </div>
+            </div>
+            <div class="creator-name">ABIDA RASHEED</div>
+            <div class="creator-role">Social Media Manager</div>
+          </div>
+
+
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="badarul muneer.png" alt="Badarul Muneer">
+              </div>
+            </div>
+            <div class="creator-name">BADARUL MUNEER</div>
+            <div class="creator-role">Video Producer</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="faisal.png" alt="Faisal">
+              </div>
+            </div>
+            <div class="creator-name">FAISAL</div>
+            <div class="creator-role">Content Creator</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="fazil.png" alt="Fazil">
+              </div>
+            </div>
+            <div class="creator-name">FAZIL</div>
+            <div class="creator-role">Marketing Strategist</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="feroz.png" alt="Feroz">
+              </div>
+            </div>
+            <div class="creator-name">FEROZ</div>
+            <div class="creator-role">Brand Designer</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="henna ayoob.png" alt="Henna Ayoob">
+              </div>
+            </div>
+            <div class="creator-name">HENNA AYOOB</div>
+            <div class="creator-role">Influencer Manager</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="henna gazal.png" alt="Henna Gazal">
+              </div>
+            </div>
+            <div class="creator-name">HENNA GAZAL</div>
+            <div class="creator-role">Content Writer</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="ishaq.png" alt="Ishaq">
+              </div>
+            </div>
+            <div class="creator-name">ISHAQ</div>
+            <div class="creator-role">Digital Strategist</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="javad.png" alt="Javad">
+              </div>
+            </div>
+            <div class="creator-name">JAVAD</div>
+            <div class="creator-role">Media Producer</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="jesna james.png" alt="Jesna James">
+              </div>
+            </div>
+            <div class="creator-name">JESNA JAMES</div>
+            <div class="creator-role">Brand Ambassador</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="kadeeja.png" alt="Kadeeja">
+              </div>
+            </div>
+            <div class="creator-name">KADEEJA</div>
+            <div class="creator-role">Community Manager</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="philip.png" alt="Philip">
+              </div>
+            </div>
+            <div class="creator-name">PHILIP</div>
+            <div class="creator-role">Creative Lead</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="safeena.png" alt="Safeena">
+              </div>
+            </div>
+            <div class="creator-name">SAFEENA</div>
+            <div class="creator-role">Social Media Expert</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="shafi myg.png" alt="Shafi">
+              </div>
+            </div>
+            <div class="creator-name">SHAFI</div>
+            <div class="creator-role">Content Director</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="shaheen.png" alt="Shaheen">
+              </div>
+            </div>
+            <div class="creator-name">SHAHEEN</div>
+            <div class="creator-role">Marketing Consultant</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="suhail.png" alt="Suhail">
+              </div>
+            </div>
+            <div class="creator-name">SUHAIL</div>
+            <div class="creator-role">Brand Strategist</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="suhana.png" alt="Suhana">
+              </div>
+            </div>
+            <div class="creator-name">SUHANA</div>
+            <div class="creator-role">Digital Creator</div>
+          </div>
+
+          <!-- Duplicate Set for Seamless Loop -->
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="jesna.png" alt="Jesna">
+              </div>
+            </div>
+            <div class="creator-name">JESNA M</div>
+            <div class="creator-role">Content Strategist</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="shamsudheen.png" alt="Shamsudheen">
+              </div>
+            </div>
+            <div class="creator-name">SHAMSUDHEEN</div>
+            <div class="creator-role">Digital Marketing Expert</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="sreelal.png" alt="Sreelal">
+              </div>
+            </div>
+            <div class="creator-name">SREELAL</div>
+            <div class="creator-role">Brand Consultant</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="abida rasheed.png" alt="Abida Rasheed">
+              </div>
+            </div>
+            <div class="creator-name">ABIDA RASHEED</div>
+            <div class="creator-role">Social Media Manager</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="asna.png" alt="Asna">
+              </div>
+            </div>
+            <div class="creator-name">ASNA</div>
+            <div class="creator-role">Creative Director</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="badarul muneer.png" alt="Badarul Muneer">
+              </div>
+            </div>
+            <div class="creator-name">BADARUL MUNEER</div>
+            <div class="creator-role">Video Producer</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="faisal.png" alt="Faisal">
+              </div>
+            </div>
+            <div class="creator-name">FAISAL</div>
+            <div class="creator-role">Content Creator</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="fazil.png" alt="Fazil">
+              </div>
+            </div>
+            <div class="creator-name">FAZIL</div>
+            <div class="creator-role">Marketing Strategist</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="feroz.png" alt="Feroz">
+              </div>
+            </div>
+            <div class="creator-name">FEROZ</div>
+            <div class="creator-role">Brand Designer</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="henna ayoob.png" alt="Henna Ayoob">
+              </div>
+            </div>
+            <div class="creator-name">HENNA AYOOB</div>
+            <div class="creator-role">Influencer Manager</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="henna gazal.png" alt="Henna Gazal">
+              </div>
+            </div>
+            <div class="creator-name">HENNA GAZAL</div>
+            <div class="creator-role">Content Writer</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="ishaq.png" alt="Ishaq">
+              </div>
+            </div>
+            <div class="creator-name">ISHAQ</div>
+            <div class="creator-role">Digital Strategist</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="javad.png" alt="Javad">
+              </div>
+            </div>
+            <div class="creator-name">JAVAD</div>
+            <div class="creator-role">Media Producer</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="jesna james.png" alt="Jesna James">
+              </div>
+            </div>
+            <div class="creator-name">JESNA JAMES</div>
+            <div class="creator-role">Brand Ambassador</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="kadeeja.png" alt="Kadeeja">
+              </div>
+            </div>
+            <div class="creator-name">KADEEJA</div>
+            <div class="creator-role">Community Manager</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="philip.png" alt="Philip">
+              </div>
+            </div>
+            <div class="creator-name">PHILIP</div>
+            <div class="creator-role">Creative Lead</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="safeena.png" alt="Safeena">
+              </div>
+            </div>
+            <div class="creator-name">SAFEENA</div>
+            <div class="creator-role">Social Media Expert</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="shafi myg.png" alt="Shafi">
+              </div>
+            </div>
+            <div class="creator-name">SHAFI</div>
+            <div class="creator-role">Content Director</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="shaheen.png" alt="Shaheen">
+              </div>
+            </div>
+            <div class="creator-name">SHAHEEN</div>
+            <div class="creator-role">Marketing Consultant</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="suhail.png" alt="Suhail">
+              </div>
+            </div>
+            <div class="creator-name">SUHAIL</div>
+            <div class="creator-role">Brand Strategist</div>
+          </div>
+
+          <div class="creator-card">
+            <div class="creator-image-wrapper">
+              <div class="creator-bg"></div>
+              <div class="creator-image">
+                <img src="suhana.png" alt="Suhana">
+              </div>
+            </div>
+            <div class="creator-name">SUHANA</div>
+            <div class="creator-role">Digital Creator</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- the second banner starts here -->
+
+
+  <section class="scroll-banner-section">
+    <div class="banner-band band-1">
+      <!-- Text repeated enough to cover flow. 
+                 Using Javascript to populate might be cleaner, 
+                 but user asked for CSS focus. We can put a few here and duplicated.
+                 For infinite scroll, we need the pattern to repeat. 
+            -->
+      <div class="banner-content">
+        Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create
+        Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow .
+        Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create
+        Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow .
+      </div>
+    </div>
+    <div class="banner-band band-2">
+      <div class="banner-content">
+        Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create
+        Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow .
+        Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create
+        Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow . Create Engage Grow .
+      </div>
+    </div>
+  </section>
+
+
+  <!-- the second banner ends here -->
+
+  <!-- Pricing Plans Section -->
+  <section class="pricing-section">
+    <div class="pricing-container">
+      <h2 class="pricing-headline">
+        Choose Your <span>Plan</span>
+      </h2>
+
+      <div class="pricing-grid">
+        <!-- Basic Plan -->
+        <div class="pricing-card">
+          <h3 class="plan-title">Basic Plan</h3>
+          <div class="plan-price">₹1,799</div>
+
+          <div class="plan-features">
+            <div class="feature-item">
+              <i class="fa-solid fa-square-check"></i>
+              <span>Pre-recorded Masterclass Videos</span>
+            </div>
+            <div class="feature-item">
+              <i class="fa-solid fa-square-xmark"></i>
+              <span>Live Classes</span>
+            </div>
+            <div class="feature-item">
+              <i class="fa-solid fa-square-check"></i>
+              <span>Certificate of Completion</span>
+            </div>
+            <div class="feature-item">
+              <i class="fa-solid fa-square-check"></i>
+              <span>Access Validity: 3 Month</span>
+            </div>
+          </div>
+
+          <button class="plan-button">Enroll Now</button>
+        </div>
+
+        <!-- Standard Plan -->
+        <div class="pricing-card">
+          <h3 class="plan-title">Standard Plan</h3>
+          <div class="plan-price">₹2,499</div>
+
+          <div class="plan-features">
+            <div class="feature-item">
+              <i class="fa-solid fa-square-check"></i>
+              <span>Pre-recorded Masterclass Videos</span>
+            </div>
+            <div class="feature-item">
+              <i class="fa-solid fa-square-check"></i>
+              <span>1 Live Class</span>
+            </div>
+            <div class="feature-item">
+              <i class="fa-solid fa-square-check"></i>
+              <span>Certificate of Completion</span>
+            </div>
+            <div class="feature-item">
+              <i class="fa-solid fa-square-check"></i>
+              <span>Access Validity: 3 Month</span>
+            </div>
+          </div>
+
+          <button class="plan-button">Enroll Now</button>
+        </div>
+
+        <!-- Advanced Plan -->
+        <div class="pricing-card">
+          <h3 class="plan-title">Advanced Plan</h3>
+          <div class="plan-price">₹3,499</div>
+
+          <div class="plan-features">
+            <div class="feature-item">
+              <i class="fa-solid fa-square-check"></i>
+              <span>Pre-recorded Masterclass Videos</span>
+            </div>
+            <div class="feature-item">
+              <i class="fa-solid fa-square-check"></i>
+              <span>6 Live Classes</span>
+            </div>
+            <div class="feature-item">
+              <i class="fa-solid fa-square-check"></i>
+              <span>Certificate of Completion</span>
+            </div>
+            <div class="feature-item">
+              <i class="fa-solid fa-square-check"></i>
+              <span>Access Validity: 12 Month</span>
+            </div>
+          </div>
+
+          <button class="plan-button">Enroll Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ  start start-->
+
+  <section class="course-module-section">
+    <div class="module-container">
+      <h2 class="module-headline">Frequently<span
+          style="margin-left: 10px; color: white;">Asked</span><br><span>Questions</span></h2>
+
+      <div class="module-grid">
+        <!-- Question 1 -->
+        <div class="module-item">
+          <div class="module-header">
+            <span>Who is this course for?</span>
+            <i class="fa-solid fa-plus icon"></i>
+          </div>
+          <div class="module-content">
+            <p>This course is designed for creators, freelancers, entrepreneurs, and anyone who wants to build a strong
+              personal brand that attracts clients and opportunities.</p>
+          </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="module-item">
+          <div class="module-header">
+            <span>How long is the course?</span>
+            <i class="fa-solid fa-plus icon"></i>
+          </div>
+          <div class="module-content">
+            <p>The core masterclass runs for 1 hr 30+ minutes, but you'll also get monthly live mentorship sessions
+              (depending on your plan).</p>
+          </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="module-item">
+          <div class="module-header">
+            <span>Will this help me grow on Instagram?</span>
+            <i class="fa-solid fa-plus icon"></i>
+          </div>
+          <div class="module-content">
+            <p>Yes. You'll learn content pillars, engagement strategies, and community-building techniques specifically
+              for Instagram.</p>
+          </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="module-item">
+          <div class="module-header">
+            <span>Is this course suitable for working professionals?</span>
+            <i class="fa-solid fa-plus icon"></i>
+          </div>
+          <div class="module-content">
+            <p>Yes! All sessions can be watched anytime, and the system is built for busy schedules.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FAQ end here -->
+
+  <!-- Script for any interactivity if needed -->
+  <script>
+    console.log("Hero Section Loaded");
+
+    // Accordion Functionality
+    const moduleHeaders = document.querySelectorAll('.module-header');
+
+    moduleHeaders.forEach(header => {
+      header.addEventListener('click', () => {
+        // Find the parent module-item, then find the content within it
+        const moduleItem = header.closest('.module-item');
+        const content = moduleItem ? moduleItem.querySelector('.module-content') : null;
+        const icon = header.querySelector('.icon');
+
+        if (!content) return;
+
+
+
+
+
+
+
+
+
+        // Close other modules if desired (optional - keeping independent for now as standard accordion often allows multiple open)
+        // If "Singular" opening is needed:
+
+
+
+        //  document.querySelectorAll('.module-content').forEach(c => {
+        //    if(c !== content && c.style.maxHeight) {
+        //         c.style.maxHeight = null;
+        //         c.classList.remove('active');
+        //         c.closest('.module-item').querySelector('.icon').classList.remove('fa-minus');
+        //        c.closest('.module-item').querySelector('.icon').classList.add('fa-plus');
+        //   }
+        //  });
+
+
+
+
+
+
+
+
+        if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+          // Collapse
+          content.style.maxHeight = null;
+          content.classList.remove('active');
+          icon.classList.remove('fa-minus');
+          icon.classList.add('fa-plus');
+        } else {
+          // Expand
+          content.style.maxHeight = content.scrollHeight + "px";
+          content.classList.add('active');
+          icon.classList.remove('fa-plus');
+          icon.classList.add('fa-minus');
+        }
+      });
+    });
+
+    // Fixed Enroll Button - Smooth Scroll to Pricing Section
+    const enrollButton = document.querySelector('.fixed-enroll-button button');
+    if (enrollButton) {
+      enrollButton.addEventListener('click', () => {
+        const pricingSection = document.querySelector('.pricing-section');
+        if (pricingSection) {
+          pricingSection.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    }
+  </script>
+
+  <!-- Fixed Enroll Button -->
+  <div class="fixed-enroll-button">
+    <button>Enroll Now</button>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="footer-section">
+    <div class="footer-container">
+      <div class="footer-content">
+        <!-- Left Column: Follow Us -->
+        <div class="footer-column footer-column-left">
+          <div class="footer-column-title">Follow us on</div>
+          <div class="footer-social-icons">
+            <a href="https://linkedin.com/company/demandschoolofficial" target="_blank" rel="noopener noreferrer"
+              aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://www.instagram.com/demand.school?igsh=Nzhudm0zdXN0azY%3D&utm_source=qr" target="_blank"
+              rel="noopener noreferrer" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Center Column: Logo -->
+        <div class="footer-column footer-column-center">
+          <div class="footer-logo">
+            <img src="d logo.png" alt="Demand School Logo">
+          </div>
+        </div>
+
+        <!-- Right Column: Contact Us -->
+        <div class="footer-column footer-column-right">
+          <div class="footer-column-title">Contact us on</div>
+          <div class="footer-social-icons">
+            <a href="https://wa.me/918891804490" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
