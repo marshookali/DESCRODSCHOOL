@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Branding Hero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* Reset & Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: black;
+      font-family: 'Montserrat', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow-x: hidden;
+      color: white;
+    }
+
+    /* 
+       SCALING STRATEGY:
+       The .hero-card serves as the scaling container.
+       We set a fixed Aspect Ratio (approx 4:5 for vertical mobile or 16:9 for desktop).
+       Wait, the request says "Maintain the exact spatial composition shown in the desktop image" on MOBILE.
+       The desktop image is a vertical-ish rounded rectangle (portrait or near square).
+       Actually, the uploaded image looks like a portrait poster.
+       
+       If the user wants strictly NO VERTICAL STACKING unlike standard mobile responsive,
+       we must treat the content like a scalable vector graphic.
+       
+       We will use 'font-size' based on container width (vw) to scale everything (em) inside.
+    */
+
+    .hero-card {
+      position: relative;
+      /* Width scales with viewport, maxing out at a reasonable desktop size */
+      width: 90vw;
+      max-width: 1000px;
+      /* Based on the portrait aspect ratio of the reference image */
+      aspect-ratio: 4 / 5;
+      /* Approximate aspect ratio of the provided card image */
+      background-color: #435c19;
+      /* Dark Olive Green */
+      border-radius: 8%;
+      /* Large rounded corners */
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+
+      /* 
+         Fluid Typography Root for this Component:
+         1cqw (container query width) equivalent using vw for simplicity here.
+         We want the font size to be proportional to width.
+         If card is 600px wide, font-size approx 10px.
+         If card is 300px wide, font-size approx 5px.
+      */
+      font-size: 1.6vw;
+      /* Base scale */
+    }
+
+    @media (min-width: 600px) {
+      .hero-card {
+        font-size: 9.6px;
+        /* fixed size when card hits max-width */
+      }
+    }
+
+    /* Wave Background */
+
+     .wave-bg {
+      position: absolute;
+      top: 45%;
+      left: -10%;
+      right: -10%;
+      height: 25%;
+      background-color: #6B8E23;
+      /* Lighter Green */
+      transform: rotate(-5deg);
+      border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+      z-index: 1;
+    }
+
+    .wave-bg::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 0;
+      right: 0;
+      bottom: -100px;
+      background-color: #6B8E23;
+    }
+
+    /* Top Badge */
+    .top-badge-container {
+      position: absolute;
+      top: 6%;
+      left: 0;
+      right: 0;
+      text-align: center;
+      z-index: 10;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(4px);
+      padding: 0.8em 2.5em;
+      border-radius: 100em;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      font-weight: 700;
+      font-size: 1.6em;
+      /* Relative to container base size */
+      text-transform: capitalize;
+    }
+
+    /* Headline */
+    .headline {
+      position: absolute;
+      top: 18%;
+      left: 5%;
+      right: 5%;
+      text-align: center;
+      z-index: 10;
+      font-size: 3.2em;
+      line-height: 1.2;
+      font-weight: 400;
+    }
+
+    .headline strong {
+      font-weight: 800;
+      color: white;
+    }
+
+    /* Speaker Image */
+    .speaker-wrapper {
+      position: absolute;
+      bottom: 0;
+      left: -5%;
+      width: 65%;
+      /* Takes up roughly left half+ */
+      height: 60%;
+      z-index: 5;
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .speaker-img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      filter: grayscale(100%) contrast(1.1);
+      /* Masking to fade bottom if needed, though reference implies solid cut at bottom */
+    }
+
+    /* Name Tag (Floating near speaker) */
+    .name-tag {
+      position: absolute;
+      bottom: 28%;
+      /* Aligned with speaker's shoulder roughly */
+      left: 48%;
+      /* To the right of the speaker */
+      z-index: 6;
+      text-align: left;
+    }
+
+    .name-tag h2 {
+      font-size: 2.5em;
+      font-weight: 800;
+      line-height: 1;
+      margin-bottom: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .name-tag .role-badge {
+      background-color: #8abd4c;
+      /* Bright green pill */
+      color: white;
+      padding: 0.4em 1em;
+      border-radius: 0.5em;
+      font-size: 1em;
+      font-weight: 700;
+      display: inline-block;
+      line-height: 1.2;
+    }
+
+    /* Enrolled Floating Card */
+    .enrolled-card {
+      position: absolute;
+      top: 42%;
+      right: -2%;
+      background-color: white;
+      color: #333;
+      padding: 0.8em 1.5em;
+      border-radius: 1.5em 1.5em 1.5em 0;
+      /* Irregular shape */
+      font-size: 2em;
+      font-weight: 800;
+      z-index: 8;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+      transform: rotate(-2deg);
+      display: flex;
+      align-items: center;
+      gap: 0.5em;
+    }
+
+    .enrolled-card svg {
+      width: 1.2em;
+      height: 1.2em;
+      color: #435c19;
+    }
+
+    /* Bottom Buttons */
+    .bottom-cta-group {
+      position: absolute;
+      bottom: 4%;
+      left: 0;
+      right: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1em;
+      /* Space between buttons */
+      z-index: 10;
+    }
+
+    .cta-pill {
+      background-color: white;
+      color: #3e5217;
+      text-decoration: none;
+      width: 65%;
+      /* Width of the button */
+      padding: 0.6em 0;
+      border-radius: 2em;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .cta-pill .label {
+      display: block;
+      font-size: 1.2em;
+      font-weight: 600;
+      color: #666;
+      margin-bottom: 0.1em;
+    }
+
+    .cta-pill .value {
+      display: block;
+      font-size: 1.8em;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    /* Decorations */
+    .sparkle {
+      position: absolute;
+      color: white;
+      opacity: 0.9;
+      z-index: 2;
+    }
+
+    .s-top-right {
+      top: 8%;
+      right: 8%;
+      width: 4em;
+    }
+
+    .s-top-left {
+      top: 15%;
+      left: 8%;
+      width: 3em;
+    }
+
+    .s-mid-right {
+      top: 60%;
+      right: 5%;
+      width: 2em;
+    }
+
+    /* Helper for very small screens to fit height if needed (optional) */
+    @media (max-width: 350px) {
+      .hero-card {
+        width: 95vw;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hero-card">
+
+    <!-- Wave Background -->
+    <div class="wave-bg"></div>
+
+    <!-- Badge -->
+    <div class="top-badge-container">
+      <div class="badge">Personal Branding Mastery</div>
+    </div>
+
+    <!-- Sparkles -->
+    <svg class="sparkle s-top-right" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12,0L14.5,9.5L24,12L14.5,14.5L12,24L9.5,14.5L0,12L9.5,9.5L12,0Z" />
+    </svg>
+    <svg class="sparkle s-top-left" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12,0L14.5,9.5L24,12L14.5,14.5L12,24L9.5,14.5L0,12L9.5,9.5L12,0Z" />
+    </svg>
+    <svg class="sparkle s-mid-right" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12,0L14.5,9.5L24,12L14.5,14.5L12,24L9.5,14.5L0,12L9.5,9.5L12,0Z" />
+    </svg>
+
+    <!-- Headline -->
+    <h1 class="headline">
+      Build a Personal Brand<br>
+      That Gets You <strong>Clients,</strong><br>
+      <strong>Respect</strong> & <strong>Opportunities</strong>
+    </h1>
+
+    <!-- Enrolled Floating Card -->
+    <div class="enrolled-card">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+        <path d="M6 12v5c3 3 9 3 12 0v-5" />
+      </svg>
+      <span>565 + Enrolled</span>
+    </div>
+
+    <!-- Speaker Section -->
+    <div class="speaker-wrapper">
+      <img src="nisam-Photoroom.png" alt="Nisam VM" class="speaker-img">
+    </div>
+
+    <!-- Name Tag -->
+    <div class="name-tag">
+      <h2>Nisam VM</h2>
+      <div class="role-badge">
+        CEO - Desgro Media<br>Demand School
+      </div>
+    </div>
+
+    <!-- Bottom Buttons -->
+    <div class="bottom-cta-group">
+      <a href="#" class="cta-pill">
+        <span class="label">Course Duration</span>
+        <span class="value">1hr 30 min +</span>
+      </a>
+      <a href="#" class="cta-pill">
+        <span class="label" style="display:none;">Monthly</span>
+        <!-- Hiding label to match look exactly if needed, but structure implies 2 lines -->
+        <span class="label">Monthly</span>
+        <span class="value">Mentorship Session</span>
+      </a>
+    </div>
+
+  </div>
+
+</body>
+
+</html>

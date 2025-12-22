@@ -13,6 +13,14 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Montserrat:wght@400;600;700;800&family=Varela+Round&display=swap"
     rel="stylesheet">
 
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&display=swap"
+    rel="stylesheet">
+
+
   <!-- Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
@@ -37,6 +45,7 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      font-family: "Unbounded", sans-serif;
     }
 
     html {
@@ -68,7 +77,7 @@
       padding: 15px 0;
       font-size: 20px;
       font-weight: 600;
-      /* text-transform: uppercase; */
+
     }
 
     /* Navigation */
@@ -131,8 +140,10 @@
 
 
     /* Main Hero Section */
+
+
     .hero-section {
-      padding: 20px;
+      padding: 30px;
       display: flex;
       justify-content: center;
     }
@@ -156,7 +167,8 @@
       text-align: center;
       display: block;
       margin: 0 auto 20px auto;
-      width: fit-content;
+      /* width: fit-content; */
+      width: 850px;
     }
 
     .inner-banner h2 {
@@ -165,18 +177,15 @@
       margin: 0;
       color: #fff;
     }
-    .nisam-about{
-      z-index: 10;
-      position: absolute;
-      bottom: 30%;
-      left: 37%;
-    } 
+
+
+
     /* Headline */
     .headline {
       font-size: 4rem;
       font-weight: 700;
       line-height: 1.2;
-      margin-bottom: 30px;
+      margin-bottom: 150px;
       text-align: center;
     }
 
@@ -186,22 +195,72 @@
 
     /* Mentor Area */
     .mentor-area {
-      
+
       text-align: center;
-      margin-bottom: -300px;
-      margin-top: -300px;
+      height: 300px;
+
+
+
+    }
+
+    .banner-wrapper {
+      z-index: -1
     }
 
     .mentor-img {
-      width: 100%;
-      max-width: 1500px;
-      height: auto;
+      /* width: 100%; */
+      max-width: 1200px;
+      /* height: auto; */
       display: block;
-      margin: 0 auto;
+      position: absolute;
       object-fit: cover;
       object-position: center;
-      z-index: -3;
-      object-fit: contain;
+      z-index: 0;
+      margin-top: -508px;
+      margin-left: 40px;
+
+
+    }
+.hero {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+/* SVG full cover */
+
+
+
+
+ .hero svg {
+  top:250px;
+  width: 100%;
+  height: 110%;
+  display: block;
+  z-index: -2;
+}
+
+
+.wave{
+  margin-top: 400px;
+}
+
+
+/* Left image */
+.hero-img {
+  position: absolute;
+  left: 40px;
+  bottom: 0;
+  height: 110%;
+  filter: grayscale(100%);
+}
+    .nisam-about {
+      z-index: 0;
+      position: absolute;
+      bottom: 35%;
+      left: 37%;
+    
     }
 
     .stats-badge {
@@ -210,17 +269,18 @@
       padding: 12px 20px;
       border-radius: 20px;
       display: inline-flex;
-      align-items:start;
+      align-items: start;
       gap: 10px;
-      width: 200px;
-      height: 250px;
-      font-weight: 700;
-      font-size: 1rem;
+      width: 300px;
+      height: 200px;
+      font-weight: 400;
+      font-size: 1.5rem;
       position: absolute;
-      top: 50%;
+      top: 40%;
       right: 5%;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
       z-index: 0;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
     }
 
     .stats-badge i {
@@ -234,22 +294,26 @@
       display: inline-block;
       transform: translateY(-20px);
       text-align: left;
-      width: 90%;
-      max-width: 300px;
+      max-width: 500px;
+      margin-left: -10px;
+      align-items: right;
+      z-index: -5;
     }
 
     .mentor-name {
-      font-weight: 800;
+      font-weight: 600;
       font-size: 1.6rem;
       display: block;
       z-index: 12;
       margin-bottom: 20px;
+      margin-left: -150px;
       text-transform: uppercase;
     }
 
     .mentor-title {
-      font-size: 1.1rem;
+      font-size: 1.5rem;
       font-weight: 600;
+      align-items: right;
       opacity: 0.9;
     }
 
@@ -257,6 +321,7 @@
     .cta-container {
       display: flex;
       flex-direction: column;
+      margin-top: 15%;
       gap: 15px;
       align-items: center;
       position: relative;
@@ -276,19 +341,20 @@
       cursor: pointer;
       transition: transform 0.2s, box-shadow 0.2s;
       text-align: center;
-      line-height: 1.4;
+      line-height: 1;
+
     }
 
     .btn-cta .cta-label {
-      font-weight: 400;
-      font-size: 0.9rem;
+      font-weight: 700;
+      font-size: 2rem;
       display: block;
       margin-bottom: 4px;
     }
 
     .btn-cta .cta-value {
       font-weight: 700;
-      font-size: 1.1rem;
+      font-size: 2rem;
       display: block;
     }
 
@@ -303,31 +369,40 @@
       color: #fff;
       font-size: 24px;
       line-height: 1;
+      width: 28px;
+      height: 28px;
       z-index: 5;
     }
+
+    /*  */
+
+
+    /*  */
 
     .star-1 {
       top: 8%;
       left: 8%;
-      font-size: 24px;
+      font-size: 50px;
+
+
     }
 
     .star-2 {
       top: 8%;
       right: 8%;
-      font-size: 18px;
+      font-size: 100px;
     }
 
     .star-3 {
       top: 20%;
       left: 5%;
-      font-size: 18px;
+      font-size: 100px;
     }
 
     .star-4 {
       top: 25%;
       right: 5%;
-      font-size: 14px;
+      font-size: 20px;
       opacity: 0.8;
     }
 
@@ -337,60 +412,143 @@
       display: block;
     }
 
+
+
+ 
     /* Mobile Responsive Styles */
     @media (max-width: 767px) {
       .nav-logo-right img {
-        height: 30px;
+        margin-top: 0;
+        height: 80px;
+        /* Increased from 30px */
       }
 
       .nav-logo-text {
         font-size: 0.9rem;
+        margin-left: 10px;
       }
 
       .hero-card {
-        padding: 30px 15px;
+        padding: 0;
         border-radius: 30px;
         display: flex;
-        flex-direction: row;
+        flex-direction: column;
+        /* Vertical stack */
+        position: relative;
+        overflow: visible;
+        padding-bottom: 20px;
       }
 
       .inner-banner {
-        padding: 10px 20px;
+        padding: 0px 0px;
         width: fit-content;
+        width: 300px;
+        margin-bottom: 20px;
+        margin-top: 0px;
       }
 
       .inner-banner h2 {
-        font-size: 2rem;
+        font-size: 1.5rem;
       }
 
       .headline {
-        font-size: 1.5rem;
-        margin-bottom: 25px;
+        font-size: 0.8rem;
+        margin-bottom: 30px;
+        margin-left: 0px;
+      }
+
+      .mentor-area {
+        margin: 20px 0;
+        position: relative;
+        width: 100%;
+        display: block;
+        /* Ensure it wraps img */
+        height: auto;
+        text-align: center;
+
       }
 
       .mentor-img {
-        max-width: 250px;
+        max-width: 300px;
+        position: relative;
+        z-index: -3;
+        margin-bottom: 0;
+      }
+
+      .nisam-about {
+        position: absolute;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        /* Center on image if needed, or left align */
+        z-index: 10;
+        width: max-content;
+        text-align: center;
+        left: 50%;
+        /* Centering specifically for mobile looks good usually, or match image left */
+      }
+
+      /* Actually, image shows name on the right of the person sometimes, but mobile image provided 
+         shows name overlapping heavily. Let's try to match the "left: 37%" logic but for mobile relative container. 
+         Wait, reference image: Name is "NISAN VM" ... overlapping the suit. 
+         Let's stick to absolute positioning relative to .mentor-area.
+      */
+      .nisam-about {
+        position: absolute;
+        bottom: 10px;
+        left: 10px;
+        /* Adjust to fit */
+        transform: none;
+        text-align: left;
       }
 
       .stats-badge {
-        position: relative;
-        top: auto;
-        right: auto;
-        margin-bottom: 15px;
-        font-size: 0.9rem;
-        padding: 10px 15px;
+        position: absolute;
+        top: 35%;
+        right: 0;
+        margin-bottom: 0;
+        font-size: 0.8rem;
+        padding: 8px 12px;
+        width: auto;
+        height: auto;
+        z-index: 5;
+        background: #fff;
+        border-radius: 10px 0 0 10px;
+        /* Slight style tweak? Or keep rounded */
+        border-radius: 20px;
       }
 
       .mentor-name-tag {
-        width: 100%;
-        max-width: 100%;
-        padding: 12px 20px;
+        width: auto;
+        padding: 8px 15px;
+        background-color: #8bc33c;
+        border-radius: 10px;
+        margin-top: 0;
+        position: relative;
+        transform: none;
+        z-index: -3;
+      }
+
+      .mentor-name {
+        font-size: 1.2rem;
+        margin-bottom: 5px;
+        color: #fff;
+        /* Ensure contrast */
+      }
+
+      .mentor-title {
+        font-size: 0.8rem;
       }
 
       .btn-cta {
         max-width: 100%;
-        padding: 12px 20px;
+        padding: 15px 10px;
         font-size: 0.9rem;
+      }
+
+      .cta-container {
+        width: 100%;
+        margin-top: 10px;
       }
 
       .star {
@@ -414,62 +572,73 @@
       }
 
       /* Pain Points Mobile Styles */
+      /* Pain Points Mobile Styles */
       .pp-card {
         padding: 15px;
-        min-height: 95px;
+        min-height: 120px;
+        display: flex;
+        align-items: flex-end;
+        /* Align images to bottom */
+        gap: 10px;
+        justify-content: space-between;
       }
 
       .pp-card h3 {
         font-size: 1.4rem;
+        flex: 1;
+        /* Take available space */
+        z-index: 2;
+        margin-bottom: 20px;
+        /* Space from bottom */
+        line-height: 1.1;
       }
 
       .pp-card img {
-        width: 100px;
+        width: 110px;
+        /* Consistent Mobile Size */
+        height: auto;
+        flex-shrink: 0;
+        margin-bottom: 0;
+        z-index: 1;
       }
-    
-      /* Cards 1 & 3: Image on right */
+
+      /* Cards 1 & 3: Text Left, Image Right */
       .card-large-left,
       .card-mid-right {
-        align-items: flex-end;
+        flex-direction: row;
+        text-align: left;
       }
 
       .card-large-left img,
       .card-mid-right img {
-        margin-left: 5px;
-        margin-right: -5px;
+        margin-bottom: -60px;
+        margin-right: -50px;
         align-self: flex-end;
+        width: 300px;
+        height: 400px;
       }
 
-      .card-large-left h3,
-      .card-mid-right h3 {
-        text-align: left;
-      }
-
-      /* Cards 2 & 4: Image on left */
+      /* Cards 2 & 4: Image Left, Text Right */
       .card-top-right,
       .card-bottom-full {
-        align-items: flex-end;
+        flex-direction: row-reverse;
+        /* Swap visual order */
+        text-align: right;
+        padding-left: 15px;
+        /* Restore padding */
+        padding-bottom: 15px;
       }
 
       .card-top-right img,
       .card-bottom-full img {
-        margin-left: 0;
-        margin-right: 5px; 
+        margin-left: -40px;
+        margin-right: 0px;
         align-self: flex-end;
         position: relative;
-        bottom: 0;
+        margin-bottom: -40px;
         left: 0;
-      }
-
-      .card-top-right,
-      .card-bottom-full {
-        padding-left: 0;
-        padding-bottom: 0;
-      }
-
-      .card-top-right h3,
-      .card-bottom-full h3 {
-        text-align: right;
+        width: 300px;
+        height: 400px;
       }
     }
 
@@ -520,7 +689,7 @@
       .headline {
         text-align: left;
         font-size: 3rem;
-        margin-bottom: 50px;
+        margin-bottom: 20px;
       }
 
       .cta-container {
@@ -555,6 +724,7 @@
         display: block;
         margin: 0 auto;
         object-fit: contain;
+        margin-top: -500px;
       }
 
       .stats-badge {
@@ -567,7 +737,7 @@
       .mentor-name-tag {
         margin-top: -40px;
         position: relative;
-        z-index: 5;
+        z-index: -3;        max-width: 800px;
         font-size: 1.1rem;
         background-color: #8bc33c;
       }
@@ -734,45 +904,42 @@
     /* Cards */
     .pp-card {
       border-radius: 30px;
-      /* padding: 20px; */
+      padding: 20px;
       display: flex;
       flex-direction: row;
       align-items: center;
       justify-content: space-between;
       position: relative;
       overflow: hidden;
+      margin: 0;
       background-color: #8dc73d;
       color: #fff;
-      min-height: 120px;
+
     }
 
     .pp-card h3 {
-      font-size: 1.8rem;
+      font-size: 2rem;
       font-weight: 800;
       line-height: 1.1;
       z-index: 2;
       margin: 0;
       flex: 1;
+      align-items: center;
     }
 
     .pp-card img {
       width: 150px;
-      height: auto;
-      object-fit: contain;
+      height: 150px;
+
       flex-shrink: 0;
+
     }
 
     /* Cards 1 & 3: Image on right, aligned to bottom */
     .card-large-left,
     .card-mid-right {
       align-items: flex-end;
-    }
-
-    .card-large-left img,
-    .card-mid-right img {
-      margin-left: 5px;
-      margin-right: -10px;
-      align-self: flex-end;
+      border-radius: 0px 30px 30px 30px;
     }
 
     .card-large-left h3,
@@ -786,16 +953,7 @@
       align-items: flex-end;
       padding-left: 0;
       padding-bottom: 0;
-    }
 
-    .card-top-right img,
-    .card-bottom-full img {
-      margin-left: 0;
-      margin-right: 5px;
-      align-self: flex-end;
-      position: relative;
-      bottom: 0;
-      left: 0;
     }
 
     .card-top-right h3,
@@ -807,6 +965,7 @@
     .card-top-right,
     .card-bottom-full {
       background-color: #556b2f;
+      border-radius: 30px 0px 30px 30px;
     }
 
 
@@ -825,11 +984,15 @@
 
       .card-top-right,
       .card-bottom-full {
-        padding: 25px 25px 0 0;
+        padding:  0 0;
       }
 
       .pp-card img {
         width: 300px;
+        height: 300px;
+        padding-bottom:-100px;
+        padding-top: -100px;
+
         /* width: 180px; */
       }
 
@@ -837,10 +1000,34 @@
       .card-mid-right img,
       .card-top-right img,
       .card-bottom-full img {
-        /* width: 180px; */
-        width: 100px;
-      }
 
+        width: 200px;
+        height: 250px;
+        position: absolute;
+
+      }
+      .card-large-left img{
+        bottom: -50px;
+        right: -10px;
+      }
+      .card-mid-right img{
+        bottom: -80px;
+        right: -40px;
+        width: 250px;
+        height: 280px;
+      }
+      .card-top-right img{
+       bottom: -69px;
+        left: -20px;
+        width: 260px;
+        height: 290px;
+      }
+      .card-bottom-full img{
+        bottom: -90px;
+        left: -30px;
+        width: 260px;
+        height: 290px;
+      }
       .pp-headline {
         font-size: 4rem;
       }
@@ -881,9 +1068,12 @@
     .ach-card {
       background-color: #8dc73d;
       color: #fff;
-      padding: 50px 30px;
-      border-radius: 40px;
-      font-size: 1.8rem;
+      padding: 30px 20px;
+      /* Reduced padding */
+      border-radius: 30px;
+      /* Gently reduced radius if needed, but keeping 40px is fine too. Let's stick to 30px per user vibe on other cards recently */
+      font-size: 2rem;
+      /* Slightly smaller font to fit */
       font-weight: 800;
       line-height: 1.1;
       text-align: center;
@@ -892,7 +1082,8 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      min-height: 200px;
+      min-height: 150px;
+      /* Reduced height */
     }
 
     @media (min-width: 1024px) {
@@ -901,9 +1092,10 @@
       }
 
       .ach-card {
-        font-size: 2rem;
-        padding: 60px 40px;
-        min-height: 250px;
+        font-size: 1.8rem;
+        padding: 40px 30px;
+        min-height: 180px;
+        /* Reduced desktop height too */
       }
     }
 
@@ -995,8 +1187,9 @@
     }
 
     /* --- Course Mentor Section --- */
+
     .course-mentor-section {
-      padding: 80px 20px;
+
       background-color: #000;
       color: #fff;
       font-family: 'Inter', sans-serif;
@@ -1039,10 +1232,11 @@
     .mentor-portrait-wrapper {
       position: absolute;
       left: 0;
+      top: -122px;
       bottom: 0;
       z-index: 2;
       width: 35%;
-      max-width: 400px;
+      max-width: 1200px;
     }
 
     .mentor-portrait {
@@ -1056,10 +1250,10 @@
 
     .mentor-info-card {
       background-color: #f5f5f5;
-      border-radius: 40px;
+      border-radius: 30px 30px 110px 30px;
       padding: 60px 50px;
-      margin-left: 25%;
-      width: 75%;
+      margin-left: 0px;
+      width: 90%;
       position: relative;
       z-index: 1;
       display: flex;
@@ -1071,15 +1265,19 @@
 
     .mentor-badge {
       background-color: #8dc73d;
-      border-radius: 20px;
+      border-radius: 50px 50px 50px 0;
+      /* Adjusted radius */
       padding: 20px 25px;
       display: inline-block;
       position: absolute;
-      left: 35%;
-      top: 50%;
+      left: 0;
+      top: 0;
+      /* Start at left edge */
+      top: 40%;
       transform: translateY(-50%);
-      z-index: 3;
-      min-width: 250px;
+      z-index: 0;
+      /* Lower z-index so it stays under other card inline content if needed, but mainly under portrait */
+      min-width: 200px;
     }
 
     .mentor-badge-name {
@@ -1111,24 +1309,24 @@
     }
 
     .follower-count-number {
-      font-size: 4.8rem;
+      font-size: 3.5rem;
       font-weight: 900;
       color: #556B2F;
       line-height: 1;
     }
 
     .follower-count-label {
-      font-size: 4.8rem;
+      font-size: 2.5rem;
       font-weight: 900;
       color: #556B2F;
-      line-height: 1.05;
+      line-height: 1;
     }
 
     .follower-count-platform {
-      font-size: 4.8rem;
+      font-size: 2.5rem;
       font-weight: 900;
       color: #556B2F;
-      line-height: 1.05;
+      line-height: 1;
     }
 
     /* Tablet Layout */
@@ -1142,7 +1340,7 @@
       }
 
       .mentor-info-card {
-        margin-left: 30%;
+        /* margin-left: 30%; */
         width: 70%;
         padding: 50px 40px;
         min-height: 350px;
@@ -1163,6 +1361,7 @@
     }
 
     /* Desktop Layout */
+    /* Desktop Layout */
     @media (min-width: 1024px) {
       .course-mentor-logo h2 {
         font-size: 4rem;
@@ -1170,43 +1369,63 @@
 
       .course-mentor-content {
         min-height: 550px;
+        width: 1725px;
       }
 
       .mentor-portrait-wrapper {
-        width: 35%;
-        max-width: 450px;
+        /* width: 38%; */
+        max-width: 1200px;
+        z-index: 10 !important;
+        /* Force on top */
       }
 
       .mentor-info-card {
-        padding: 70px 60px;
+        padding: 40px 60px 60px 60px;
         min-height: 450px;
+        /* margin-left: 20%; */
+        /* Shifted to allow more overlap */
+        width: 80%;
       }
 
       .mentor-badge {
-        padding: 25px 30px;
-        min-width: 280px;
+        padding: 25px 40px 25px 11%;
+        min-width: 500px;
+        left: 340px;
+        top: 28%;
+        /* Pull out to left to sit behind person */
+        border-radius: 30px 30px 10px 30px;
+
       }
 
       .mentor-badge-name {
-        font-size: 2rem;
+        font-size: 2.2rem;
+
       }
 
       .mentor-badge-title {
-        font-size: 1rem;
+        font-size: 1.1rem;
+
       }
 
       .follower-count-number {
-        font-size: 5.5rem;
+        font-size: 4rem;
+        /* Huge as per image */
       }
 
       .follower-count-label {
-        font-size: 1.8rem;
+        font-size: 3.5rem;
+        /* Smaller hierarchy */
       }
 
       .follower-count-platform {
-        font-size: 1.1rem;
+        font-size: 5rem;
       }
     }
+
+    .follower-count-platform {
+      font-size: 3.5rem;
+    }
+
 
     /* Mobile Responsive */
     @media (max-width: 767px) {
@@ -1225,7 +1444,7 @@
       }
 
       .course-mentor-content {
-        flex-direction: column;
+
         min-height: auto;
         align-items: center;
       }
@@ -1234,11 +1453,18 @@
         position: relative;
         width: 100%;
         max-width: 300px;
-        margin-bottom: 20px;
+        margin-bottom: 0px;
+        z-index: 3;
+        position: absolute;
+        max-height: 200px;
+        top: -5px;
+        margin: 0;
+        left: -30px;
       }
 
       .mentor-portrait {
         filter: grayscale(100%);
+        margin: 0;
       }
 
       .mentor-info-card {
@@ -1248,22 +1474,28 @@
         flex-direction: column;
         align-items: center;
         gap: 30px;
-        min-height: auto;
+        max-height: 150px;
+        position: relative;
+
       }
 
       .mentor-badge {
         position: relative;
-        left: auto;
-        top: auto;
+        /* left: auto;
+        top: auto; */
+        padding-left: 60px;
+        left: 30px;
+        top: 40px;
+        border-radius: 0px 10px 40px 20px;
         transform: none;
         width: 100%;
-        max-width: 280px;
+        max-width: 240px;
         padding: 18px 22px;
         text-align: center;
       }
 
       .mentor-badge-name {
-        font-size: 1.5rem;
+        font-size: 1.2rem;
       }
 
       .mentor-badge-title {
@@ -1397,11 +1629,12 @@
       font-size: 1.3rem;
       font-weight: 800;
       color: #8dc73d;
-      margin-top: 5px;
+      margin-top: -90px;
+      /* Reduced gap as requested */
       margin-bottom: 5px;
       text-transform: uppercase;
       line-height: 1.2;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.5px
     }
 
     .creator-role {
@@ -1424,6 +1657,56 @@
 
     /* Mobile Responsive */
     @media (max-width: 767px) {
+      /* Pain Points Desktop Styles */
+      @media (min-width: 768px) {
+        .pp-grid {
+          grid-template-columns: 1fr 1fr;
+          /* 2 Columns on Desktop */
+          gap: 30px;
+        }
+
+        .pp-card {
+          flex-direction: row;
+          align-items: center;
+          padding: 30px;
+          min-height: 180px;
+        }
+
+        .pp-card h3 {
+          font-size: 1.8rem;
+          margin-bottom: 0;
+          line-height: 1.2;
+        }
+
+        .pp-card img {
+          width: 140px;
+          height: 140px;
+          /* Reset any mobile-specific margins/positioning */
+          margin: 0;
+          position: static;
+        }
+
+        /* Specific Card Alignments for Desktop visual variety if desired, 
+           or keep uniform. Let's keep the original "image on right, image on left" variety if present */
+
+        /* Cards 1 & 3: Standard */
+        .card-large-left,
+        .card-mid-right {
+          text-align: left;
+          justify-content: space-between;
+        }
+
+        /* Cards 2 & 4: Reversed on desktop too? 
+           Original code had some variation. Let's ensure images are visible.
+           Simple alternating:
+        */
+        .card-top-right,
+        .card-bottom-full {
+          flex-direction: row-reverse;
+          text-align: right;
+        }
+      }
+
       .creators-section {
         padding: 60px 15px;
       }
@@ -1503,14 +1786,15 @@
 
     .pricing-card {
       background-color: #58751c;
-      border-radius: 30px 50px 30px 30px;
-      padding: 40px 30px;
+      border-radius: 20px 100px 30px 30px;
+      padding: 50px 30px;
       flex: 1;
       max-width: 380px;
       display: flex;
       flex-direction: column;
       transition: transform 0.3s ease, box-shadow 0.3s ease;
       border: 2px solid transparent;
+      min-height: 550px;
     }
 
     .pricing-card:hover {
@@ -1546,7 +1830,7 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 20px;
-      font-size: 1rem;
+      font-size: 1.5rem;
       color: #fff;
       line-height: 1.5;
     }
@@ -1557,16 +1841,16 @@
     }
 
     .feature-item .fa-square-check {
-      color: #8dc73d;
+      color: white;
     }
 
     .feature-item .fa-square-xmark {
-      color: #ff4444;
+      color: white;
     }
 
     .plan-button {
       background-color: #fff;
-      color: #8dc73d;
+      color: #58751c;
       border: none;
       padding: 18px 30px;
       border-radius: 15px;
@@ -1585,7 +1869,7 @@
       box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
     }
 
-    /* Mobile - Horizontal Scroll Carousel */
+    /* Mobile - Vertical Stack */
     @media (max-width: 1023px) {
       .pricing-section {
         padding: 60px 15px;
@@ -1598,15 +1882,10 @@
 
       .pricing-grid {
         display: flex;
-        flex-direction: row;
-        overflow-x: auto;
-        overflow-y: hidden;
-        scroll-snap-type: x mandatory;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-        -ms-overflow-style: none;
-        padding-bottom: 10px;
-        gap: 20px;
+        flex-direction: column;
+        /* Stack vertically */
+        align-items: center;
+        gap: 30px;
       }
 
       .pricing-grid::-webkit-scrollbar {
@@ -1614,11 +1893,10 @@
       }
 
       .pricing-card {
-        flex: 0 0 calc(100% - 40px);
-        min-width: calc(100% - 40px);
-        max-width: calc(100% - 40px);
-        scroll-snap-align: center;
-        scroll-snap-stop: always;
+        width: 100%;
+        max-width: 400px;
+        /* Limit width for better look */
+        flex: auto;
       }
 
       .pricing-card:hover {
@@ -1649,8 +1927,9 @@
       background-color: #6a9413;
       color: #fff;
       font-family: var(--font-primary);
-      margin-top: 100px;
-      padding: 10px 5px;
+      margin-top: 50px;
+      /* Reduced margin */
+      padding: 20px 10px;
     }
 
     .footer-container {
@@ -1659,10 +1938,11 @@
     }
 
     .footer-content {
-      display: flex;
-      flex-direction: column;
-      gap: 40px;
-      align-items: center;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px 10px;
+      align-items: start;
+      /* align top to handle different heights */
       text-align: center;
     }
 
@@ -1670,40 +1950,50 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 15px;
+      gap: 10px;
     }
 
-    /* Mobile Order: Follow Us (1) → Contact Us (2) → Logo (3) */
+    /* Mobile Order: Follow Us (Left) | Contact (Right) | Logo (Bottom Center) */
     .footer-column-left {
-      order: 1;
+      grid-column: 1;
+      grid-row: 1;
+      order: unset;
+      /* Remove user orders */
     }
 
     .footer-column-right {
-      order: 2;
+      grid-column: 2;
+      grid-row: 1;
+      order: unset;
     }
 
     .footer-column-center {
-      order: 3;
+      grid-column: 1 / -1;
+      /* Span full width */
+      grid-row: 2;
+      order: unset;
+      margin-top: 10px;
     }
 
     .footer-column-title {
       font-size: 1rem;
-      font-weight: 600;
+      font-weight: 700;
       margin-bottom: 5px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
+      letter-spacing: -0.5px;
+      /* Tighter tracking like image */
     }
 
     .footer-social-icons {
       display: flex;
-      gap: 20px;
+      gap: 15px;
       align-items: center;
       justify-content: center;
     }
 
     .footer-social-icons a {
       color: #fff;
-      font-size: 2rem;
+      font-size: 2.2rem;
+      /* Slightly larger icons */
       transition: transform 0.3s ease, opacity 0.3s ease;
       cursor: pointer;
     }
@@ -1720,7 +2010,7 @@
     }
 
     .footer-logo img {
-      max-width: 200px;
+      max-width: 180px;
       height: auto;
     }
 
@@ -1728,7 +2018,10 @@
     /* Desktop Layout */
     @media (min-width: 768px) {
       .footer-content {
+        display: flex;
+        /* Restore Flexbox for Desktop */
         flex-direction: row;
+        gap: 40px;
         justify-content: space-between;
         align-items: center;
         text-align: left;
@@ -1737,20 +2030,28 @@
       .footer-column {
         flex: 1;
         align-items: flex-start;
+        gap: 15px;
       }
 
       /* Reset order for desktop: Follow Us (1) | Logo (2) | Contact Us (3) */
       .footer-column-left {
+        grid-column: auto;
+        grid-row: auto;
         order: 1;
       }
 
       .footer-column-center {
+        grid-column: auto;
+        grid-row: auto;
+        margin-top: 0;
         order: 2;
         align-items: center;
         flex: 1;
       }
 
       .footer-column-right {
+        grid-column: auto;
+        grid-row: auto;
         order: 3;
         align-items: flex-end;
         flex: 1;
@@ -1874,58 +2175,82 @@
   </div>
 
   <!-- Main Hero Section -->
-  <section class="hero-section">
+
+
+   <section class="hero-section">
     <div class="hero-card">
 
-      <!-- Four-Pointed Stars -->
+      
+      <i class="fa-thin fa-sparkle"></i>
       <div class="star star-1"></div>
       <div class="star star-2"></div>
       <div class="star star-3"></div>
       <div class="star star-4"></div>
 
-      
-        <div class="inner-banner">
-          <h2>Personal Branding Mastery</h2>
+
+      <div class="inner-banner">
+        <h2>Personal Branding Mastery</h2>
+      </div>
+
+      <h1 class="headline"> <span style="font-weight: 100;">Build a Personal Brand <br>
+          That Gets You</span>
+        <span class="">Clients,</span> <br>
+        <span class="">Respect</span> & <span class="">Opportunities</span>
+      </h1>
+
+
+      <div class="stats-badge">
+        <i class="fa-solid fa-graduation-cap"></i> <span>565+ Enrolled</span>
+      </div>
+
+      <div class="mentor-area">
+        <!-- HTML -->
+       <div class="hero">
+  <!-- SVG SHAPE -->
+  <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+    <path class="wave"
+      d="M0,60
+         C240,10 480,10 720,40
+         C960,70 1200,60 1440,30
+         L1440,260
+         C1200,300 960,300 720,280
+         C480,260 240,260 0,300
+         Z"
+      fill="#6b8e23"/>
+  </svg>
+
+  <!-- IMAGE -->
+  <img src="man.png" class="hero-img" />
+</div>
+        <div>
+          <img src="nisam.png" alt="Nisam VM" class="mentor-img">
         </div>
 
-        <h1 class="headline">
-          Build a Personal Brand <br>
-          That Gets You <span class="highlight-green">Clients,</span> <br>
-          <span class="highlight-green">Respect</span> & <span class="highlight-green">Opportunities</span>
-        </h1>
+        <div class="nisam-about">
+          <span class="mentor-name">NISAM VM</span>
+          <div class="mentor-name-tag">
 
-          
-        <div class="stats-badge">
-          <i class="fa-solid fa-graduation-cap"></i> <span>565+ Enrolled</span>
-        </div>
-
-        <div class="mentor-area">
-          <img src="nisam vm.png" alt="Nisam VM" class="mentor-img">
-          <div class="nisam-about">
-            <span class="mentor-name">NISAM VM</span>
-             <div 
-          class="mentor-name-tag">
-            
             <span class="mentor-title">CEO - Desgro Media <br> Demand School</span>
           </div>
-          </div>
-          
-          
+        </div>
 
-         
-        </div>
-       <div class="cta-container">
-          <button class="btn-cta">
-            <span class="cta-label">Course Duration</span>
-            <span class="cta-value">1hr 30 min +</span>
-          </button>
-          <button class="btn-cta">
-            <span class="cta-value">Monthly Mentorship Session</span>
-          </button>
-        </div>
+      </div>
+
+
+      <div class="cta-container">
+        <button class="btn-cta">
+          <span class="cta-label">Course Duration</span>
+          <span class="">1hr 30 min +</span>
+        </button>
+        <button class="btn-cta">
+          <span class="cta-value">Monthly Mentorship Session</span>
+        </button>
+      </div>
 
     </div>
-  </section>
+  </section> 
+
+
 
   <!-- Scroll Banner Section -->
   <section class="scroll-banner-section">
@@ -1966,7 +2291,7 @@
       <h2 class="pp-headline">
         <span>Struggling</span> With <br>
         Any of These?
-      </h2> 
+      </h2>
 
       <div class="pp-grid">
         <!-- Item 1: Large Left -->
@@ -2039,9 +2364,9 @@
             <i class="fa-solid fa-plus icon"></i>
           </div>
           <div class="module-content">
-            <p>• Why personal branding matters in today's digital-first world<br>
-              • How a strong personal brand creates career and business opportunities<br>
-              • The impact of personal branding on trust, influence, and visibility</p>
+            <p> Why personal branding matters in today's digital-first world<br>
+              How a strong personal brand creates career and business opportunities<br>
+              The impact of personal branding on trust, influence, and visibility</p>
           </div>
         </div>
 
@@ -2052,9 +2377,9 @@
             <i class="fa-solid fa-plus icon"></i>
           </div>
           <div class="module-content">
-            <p>• Identifying your niche and area of expertise<br>
-              • How to understand your target audience and their needs<br>
-              • Defining your brand personality and tone of voice</p>
+            <p> Identifying your niche and area of expertise<br>
+              How to understand your target audience and their needs<br>
+              Defining your brand personality and tone of voice</p>
           </div>
         </div>
 
@@ -2065,10 +2390,10 @@
             <i class="fa-solid fa-plus icon"></i>
           </div>
           <div class="module-content">
-            <p>• Types of content that work for personal brands<br>
-              • Creating content that reflects your identity and expertise<br>
-              • Basics of storytelling for personal branding<br>
-              • Building confidence to show up on camera or in writing</p>
+            <p>Types of content that work for personal brands<br>
+              Creating content that reflects your identity and expertise<br>
+              Basics of storytelling for personal branding<br>
+              Building confidence to show up on camera or in writing</p>
           </div>
         </div>
 
@@ -2079,9 +2404,9 @@
             <i class="fa-solid fa-plus icon"></i>
           </div>
           <div class="module-content">
-            <p>• Psychology behind viral content<br>
-              • What makes people stop scrolling<br>
-              • Using emotions, relatability, and trends effectively</p>
+            <p> Psychology behind viral content<br>
+              What makes people stop scrolling<br>
+              Using emotions, relatability, and trends effectively</p>
           </div>
         </div>
 
@@ -2092,9 +2417,9 @@
             <i class="fa-solid fa-plus icon"></i>
           </div>
           <div class="module-content">
-            <p>• Simple frameworks to organise content ideas<br>
-              • How to script short-form and long-form content<br>
-              • Structuring posts for clarity and impact</p>
+            <p> Simple frameworks to organise content ideas<br>
+              How to script short-form and long-form content<br>
+              Structuring posts for clarity and impact</p>
           </div>
         </div>
 
@@ -2105,9 +2430,9 @@
             <i class="fa-solid fa-plus icon"></i>
           </div>
           <div class="module-content">
-            <p>• Difference between followers and community<br>
-              • Building trust through authentic interaction<br>
-              • How to engage using comments, DMs, and stories</p>
+            <p> Difference between followers and community<br>
+              Building trust through authentic interaction<br>
+              How to engage using comments, DMs, and stories</p>
           </div>
         </div>
 
@@ -2118,9 +2443,9 @@
             <i class="fa-solid fa-plus icon"></i>
           </div>
           <div class="module-content">
-            <p>• Positioning yourself as an industry expert<br>
-              • Creating thought leadership content<br>
-              • Sharing insights, opinions, and experiences confidently</p>
+            <p> Positioning yourself as an industry expert<br>
+              Creating thought leadership content<br>
+              Sharing insights, opinions, and experiences confidently</p>
           </div>
         </div>
 
@@ -2131,20 +2456,15 @@
             <i class="fa-solid fa-plus icon"></i>
           </div>
           <div class="module-content">
-            <p>• Developing the right mindset for long-term growth<br>
-              • Overcoming fear, self-doubt, and burnout<br>
-              • Building habits that keep your personal brand growing</p>
+            <p> Developing the right mindset for long-term growth<br>
+              Overcoming fear, self-doubt, and burnout<br>
+              Building habits that keep your personal brand growing</p>
           </div>
         </div>
 
       </div>
     </div>
   </section>
-
-
-
-
-  <!--  mentor -->
 
 
 
@@ -2161,14 +2481,14 @@
 
       <div class="course-mentor-content">
         <div class="mentor-portrait-wrapper">
-          <img src="nisam.png" alt="Nisam VM" class="mentor-portrait">
+          <img src="nisam-Photoroom.png" alt="Nisam VM" class="mentor-portrait">
         </div>
 
         <div class="mentor-info-card">
           <div class="mentor-badge">
             <span class="mentor-badge-name">NISAM VM</span>
             <span class="mentor-badge-title">
-              CEO - Desgro Media<br>
+              CEO - <span> Desgro Media</span><br>
               Demand School
             </span>
           </div>
